@@ -1,0 +1,1257 @@
+{
+  "vocab_size": 4096,
+  "splits": {
+    "train": {
+      "tokens": 153819191,
+      "used_vocabulary": 4021,
+      "unknown_tokens": 0
+    },
+    "valid": {
+      "tokens": 322028,
+      "used_vocabulary": 3920,
+      "unknown_tokens": 0,
+      "long_lines": 1563,
+      "unique_long_lines": 1563,
+      "exact_train_overlap_lines": 3,
+      "exact_train_overlap_unique": 3
+    },
+    "test": {
+      "tokens": 367614,
+      "used_vocabulary": 3935,
+      "unknown_tokens": 0,
+      "long_lines": 1774,
+      "unique_long_lines": 1774,
+      "exact_train_overlap_lines": 41,
+      "exact_train_overlap_unique": 41
+    }
+  },
+  "method": "Exact normalized lines >=160 characters; duplicate counts concern line occurrences. Does not detect paraphrase or shorter overlap.",
+  "tokenizer_examples": [
+    {
+      "text": "The Moon is bright",
+      "pieces": [
+        "T",
+        "he",
+        "\u0120M",
+        "oon",
+        "\u0120is",
+        "\u0120br",
+        "ight"
+      ]
+    },
+    {
+      "text": "Once upon a time",
+      "pieces": [
+        "O",
+        "n",
+        "ce",
+        "\u0120upon",
+        "\u0120a",
+        "\u0120time"
+      ]
+    },
+    {
+      "text": "A computer learns from data.",
+      "pieces": [
+        "A",
+        "\u0120comp",
+        "uter",
+        "\u0120le",
+        "arn",
+        "s",
+        "\u0120from",
+        "\u0120d",
+        "ata",
+        "."
+      ]
+    },
+    {
+      "text": "4 @-@ 5",
+      "pieces": [
+        "4",
+        "\u0120@-@",
+        "\u01205"
+      ]
+    },
+    {
+      "text": "Hello, world!",
+      "pieces": [
+        "H",
+        "ell",
+        "o",
+        ",",
+        "\u0120world",
+        "!"
+      ]
+    }
+  ],
+  "bigram_validation": {
+    "smoothing": "add-one",
+    "eval_tokens": 16384,
+    "loss": 4.73085770517017,
+    "perplexity": 113.39277822356306,
+    "top1_accuracy": 0.16552734375
+  },
+  "generations": [
+    {
+      "step": 10000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 31,
+          "distinct_word_fraction": 0.6451612903225806,
+          "repeated_trigram_fraction": 0.034482758620689655
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 37,
+          "distinct_word_fraction": 0.7297297297297297,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 25,
+          "distinct_word_fraction": 0.68,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 35,
+          "distinct_word_fraction": 0.7142857142857143,
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "step": 15000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 35,
+          "distinct_word_fraction": 0.8285714285714286,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 39,
+          "distinct_word_fraction": 0.6923076923076923,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 40,
+          "distinct_word_fraction": 0.7,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 22,
+          "distinct_word_fraction": 0.8181818181818182,
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "step": 20000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 44,
+          "distinct_word_fraction": 0.7272727272727273,
+          "repeated_trigram_fraction": 0.023809523809523808
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 42,
+          "distinct_word_fraction": 0.5,
+          "repeated_trigram_fraction": 0.1
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 33,
+          "distinct_word_fraction": 0.6666666666666666,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 35,
+          "distinct_word_fraction": 0.5428571428571428,
+          "repeated_trigram_fraction": 0.09090909090909091
+        }
+      ]
+    },
+    {
+      "step": 25000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 46,
+          "distinct_word_fraction": 0.6521739130434783,
+          "repeated_trigram_fraction": 0.022727272727272728
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 40,
+          "distinct_word_fraction": 0.7,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 37,
+          "distinct_word_fraction": 0.4864864864864865,
+          "repeated_trigram_fraction": 0.11428571428571428
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 37,
+          "distinct_word_fraction": 0.7837837837837838,
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "step": 30000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 41,
+          "distinct_word_fraction": 0.6097560975609756,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 32,
+          "distinct_word_fraction": 0.8125,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 31,
+          "distinct_word_fraction": 0.8709677419354839,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 44,
+          "distinct_word_fraction": 0.6590909090909091,
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "step": 35000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 44,
+          "distinct_word_fraction": 0.6363636363636364,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 33,
+          "distinct_word_fraction": 0.7575757575757576,
+          "repeated_trigram_fraction": 0.03225806451612903
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 30,
+          "distinct_word_fraction": 0.7,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 37,
+          "distinct_word_fraction": 0.8648648648648649,
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "step": 40000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 35,
+          "distinct_word_fraction": 0.7714285714285715,
+          "repeated_trigram_fraction": 0.030303030303030304
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 36,
+          "distinct_word_fraction": 0.7777777777777778,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 43,
+          "distinct_word_fraction": 0.46511627906976744,
+          "repeated_trigram_fraction": 0.12195121951219512
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 28,
+          "distinct_word_fraction": 0.6428571428571429,
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "step": 45000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 48,
+          "distinct_word_fraction": 0.6666666666666666,
+          "repeated_trigram_fraction": 0.043478260869565216
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 37,
+          "distinct_word_fraction": 0.7297297297297297,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 35,
+          "distinct_word_fraction": 0.7714285714285715,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 44,
+          "distinct_word_fraction": 0.7045454545454546,
+          "repeated_trigram_fraction": 0.023809523809523808
+        }
+      ]
+    },
+    {
+      "step": 50000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 31,
+          "distinct_word_fraction": 0.7741935483870968,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 48,
+          "distinct_word_fraction": 0.625,
+          "repeated_trigram_fraction": 0.021739130434782608
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 30,
+          "distinct_word_fraction": 0.7333333333333333,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 34,
+          "distinct_word_fraction": 0.6764705882352942,
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "step": 55000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 32,
+          "distinct_word_fraction": 0.8125,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 31,
+          "distinct_word_fraction": 0.8387096774193549,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 33,
+          "distinct_word_fraction": 0.7878787878787878,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 26,
+          "distinct_word_fraction": 0.6538461538461539,
+          "repeated_trigram_fraction": 0.041666666666666664
+        }
+      ]
+    },
+    {
+      "step": 60000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 31,
+          "distinct_word_fraction": 0.6774193548387096,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 32,
+          "distinct_word_fraction": 0.65625,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 33,
+          "distinct_word_fraction": 0.6666666666666666,
+          "repeated_trigram_fraction": 0.03225806451612903
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 35,
+          "distinct_word_fraction": 0.7142857142857143,
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "step": 65000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 37,
+          "distinct_word_fraction": 0.7027027027027027,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 25,
+          "distinct_word_fraction": 0.88,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 26,
+          "distinct_word_fraction": 0.7307692307692307,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 44,
+          "distinct_word_fraction": 0.6363636363636364,
+          "repeated_trigram_fraction": 0.047619047619047616
+        }
+      ]
+    },
+    {
+      "step": 70000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 29,
+          "distinct_word_fraction": 0.6896551724137931,
+          "repeated_trigram_fraction": 0.037037037037037035
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 30,
+          "distinct_word_fraction": 0.7666666666666667,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 34,
+          "distinct_word_fraction": 0.8235294117647058,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 36,
+          "distinct_word_fraction": 0.7222222222222222,
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "step": 75000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 36,
+          "distinct_word_fraction": 0.6666666666666666,
+          "repeated_trigram_fraction": 0.029411764705882353
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 46,
+          "distinct_word_fraction": 0.717391304347826,
+          "repeated_trigram_fraction": 0.022727272727272728
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 35,
+          "distinct_word_fraction": 0.6857142857142857,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 42,
+          "distinct_word_fraction": 0.7857142857142857,
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "step": 80000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 44,
+          "distinct_word_fraction": 0.5454545454545454,
+          "repeated_trigram_fraction": 0.023809523809523808
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 39,
+          "distinct_word_fraction": 0.717948717948718,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 43,
+          "distinct_word_fraction": 0.6046511627906976,
+          "repeated_trigram_fraction": 0.024390243902439025
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 37,
+          "distinct_word_fraction": 0.5945945945945946,
+          "repeated_trigram_fraction": 0.02857142857142857
+        }
+      ]
+    },
+    {
+      "step": 85000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 24,
+          "distinct_word_fraction": 0.7083333333333334,
+          "repeated_trigram_fraction": 0.13636363636363635
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 28,
+          "distinct_word_fraction": 0.6785714285714286,
+          "repeated_trigram_fraction": 0.038461538461538464
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 32,
+          "distinct_word_fraction": 0.8125,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 32,
+          "distinct_word_fraction": 0.6875,
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "step": 90000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 27,
+          "distinct_word_fraction": 0.5555555555555556,
+          "repeated_trigram_fraction": 0.12
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 36,
+          "distinct_word_fraction": 0.6111111111111112,
+          "repeated_trigram_fraction": 0.029411764705882353
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 28,
+          "distinct_word_fraction": 0.6785714285714286,
+          "repeated_trigram_fraction": 0.07692307692307693
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 25,
+          "distinct_word_fraction": 0.88,
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "step": 95000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 27,
+          "distinct_word_fraction": 0.7407407407407407,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 26,
+          "distinct_word_fraction": 0.6538461538461539,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 28,
+          "distinct_word_fraction": 0.7857142857142857,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 35,
+          "distinct_word_fraction": 0.7714285714285715,
+          "repeated_trigram_fraction": 0.030303030303030304
+        }
+      ]
+    },
+    {
+      "step": 100000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 19,
+          "distinct_word_fraction": 0.9473684210526315,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 19,
+          "distinct_word_fraction": 0.631578947368421,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 30,
+          "distinct_word_fraction": 0.7666666666666667,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 28,
+          "distinct_word_fraction": 0.7142857142857143,
+          "repeated_trigram_fraction": 0.038461538461538464
+        }
+      ]
+    },
+    {
+      "step": 105000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 36,
+          "distinct_word_fraction": 0.6388888888888888,
+          "repeated_trigram_fraction": 0.029411764705882353
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 25,
+          "distinct_word_fraction": 0.76,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 31,
+          "distinct_word_fraction": 0.7419354838709677,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 31,
+          "distinct_word_fraction": 0.8064516129032258,
+          "repeated_trigram_fraction": 0.034482758620689655
+        }
+      ]
+    },
+    {
+      "step": 110000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 43,
+          "distinct_word_fraction": 0.6046511627906976,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 44,
+          "distinct_word_fraction": 0.75,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 29,
+          "distinct_word_fraction": 0.8275862068965517,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 35,
+          "distinct_word_fraction": 0.6857142857142857,
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "step": 115000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 1,
+          "distinct_word_fraction": 1.0,
+          "repeated_trigram_fraction": null
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 23,
+          "distinct_word_fraction": 0.30434782608695654,
+          "repeated_trigram_fraction": 0.6190476190476191
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 37,
+          "distinct_word_fraction": 0.5675675675675675,
+          "repeated_trigram_fraction": 0.02857142857142857
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 43,
+          "distinct_word_fraction": 0.4418604651162791,
+          "repeated_trigram_fraction": 0.21951219512195122
+        }
+      ]
+    },
+    {
+      "step": 120000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 22,
+          "distinct_word_fraction": 0.7272727272727273,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 41,
+          "distinct_word_fraction": 0.5853658536585366,
+          "repeated_trigram_fraction": 0.10256410256410256
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 31,
+          "distinct_word_fraction": 0.6129032258064516,
+          "repeated_trigram_fraction": 0.034482758620689655
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 38,
+          "distinct_word_fraction": 0.7631578947368421,
+          "repeated_trigram_fraction": 0.027777777777777776
+        }
+      ]
+    },
+    {
+      "step": 125000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 38,
+          "distinct_word_fraction": 0.6842105263157895,
+          "repeated_trigram_fraction": 0.027777777777777776
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 34,
+          "distinct_word_fraction": 0.6176470588235294,
+          "repeated_trigram_fraction": 0.03125
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 34,
+          "distinct_word_fraction": 0.7352941176470589,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 34,
+          "distinct_word_fraction": 0.7058823529411765,
+          "repeated_trigram_fraction": 0.0625
+        }
+      ]
+    },
+    {
+      "step": 130000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 41,
+          "distinct_word_fraction": 0.6585365853658537,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 42,
+          "distinct_word_fraction": 0.6190476190476191,
+          "repeated_trigram_fraction": 0.05
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 36,
+          "distinct_word_fraction": 0.7222222222222222,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 29,
+          "distinct_word_fraction": 0.7931034482758621,
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "step": 135000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 40,
+          "distinct_word_fraction": 0.65,
+          "repeated_trigram_fraction": 0.05263157894736842
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 47,
+          "distinct_word_fraction": 0.6595744680851063,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 50,
+          "distinct_word_fraction": 0.66,
+          "repeated_trigram_fraction": 0.020833333333333332
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 27,
+          "distinct_word_fraction": 0.7037037037037037,
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "step": 140000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 31,
+          "distinct_word_fraction": 0.7419354838709677,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 32,
+          "distinct_word_fraction": 0.6875,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 35,
+          "distinct_word_fraction": 0.6,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 38,
+          "distinct_word_fraction": 0.7105263157894737,
+          "repeated_trigram_fraction": 0.027777777777777776
+        }
+      ]
+    },
+    {
+      "step": 145000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 27,
+          "distinct_word_fraction": 0.7777777777777778,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 32,
+          "distinct_word_fraction": 0.8125,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 31,
+          "distinct_word_fraction": 0.7741935483870968,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 30,
+          "distinct_word_fraction": 0.5333333333333333,
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "step": 150000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 30,
+          "distinct_word_fraction": 0.7333333333333333,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 37,
+          "distinct_word_fraction": 0.6486486486486487,
+          "repeated_trigram_fraction": 0.02857142857142857
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 47,
+          "distinct_word_fraction": 0.5957446808510638,
+          "repeated_trigram_fraction": 0.022222222222222223
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 28,
+          "distinct_word_fraction": 0.8214285714285714,
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "step": 155000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 26,
+          "distinct_word_fraction": 0.6923076923076923,
+          "repeated_trigram_fraction": 0.041666666666666664
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 38,
+          "distinct_word_fraction": 0.7894736842105263,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 34,
+          "distinct_word_fraction": 0.7058823529411765,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 35,
+          "distinct_word_fraction": 0.7428571428571429,
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "step": 160000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 25,
+          "distinct_word_fraction": 0.76,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 32,
+          "distinct_word_fraction": 0.5625,
+          "repeated_trigram_fraction": 0.06666666666666667
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 29,
+          "distinct_word_fraction": 0.7931034482758621,
+          "repeated_trigram_fraction": 0.037037037037037035
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 37,
+          "distinct_word_fraction": 0.7297297297297297,
+          "repeated_trigram_fraction": 0.02857142857142857
+        }
+      ]
+    },
+    {
+      "step": 165000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 34,
+          "distinct_word_fraction": 0.6470588235294118,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 36,
+          "distinct_word_fraction": 0.6666666666666666,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 37,
+          "distinct_word_fraction": 0.6216216216216216,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 29,
+          "distinct_word_fraction": 0.7241379310344828,
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "step": 170000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 41,
+          "distinct_word_fraction": 0.8048780487804879,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 23,
+          "distinct_word_fraction": 0.8695652173913043,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 25,
+          "distinct_word_fraction": 0.8,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 28,
+          "distinct_word_fraction": 0.6428571428571429,
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "step": 175000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 42,
+          "distinct_word_fraction": 0.5952380952380952,
+          "repeated_trigram_fraction": 0.1
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 37,
+          "distinct_word_fraction": 0.7297297297297297,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 27,
+          "distinct_word_fraction": 0.8518518518518519,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 29,
+          "distinct_word_fraction": 0.7586206896551724,
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "step": 180000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 34,
+          "distinct_word_fraction": 0.7941176470588235,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 40,
+          "distinct_word_fraction": 0.625,
+          "repeated_trigram_fraction": 0.02631578947368421
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 38,
+          "distinct_word_fraction": 0.7105263157894737,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 28,
+          "distinct_word_fraction": 0.7857142857142857,
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "step": 185000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 38,
+          "distinct_word_fraction": 0.5789473684210527,
+          "repeated_trigram_fraction": 0.08333333333333333
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 26,
+          "distinct_word_fraction": 0.5769230769230769,
+          "repeated_trigram_fraction": 0.125
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 36,
+          "distinct_word_fraction": 0.7777777777777778,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 31,
+          "distinct_word_fraction": 0.8064516129032258,
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "step": 190000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 32,
+          "distinct_word_fraction": 0.65625,
+          "repeated_trigram_fraction": 0.1
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 26,
+          "distinct_word_fraction": 0.6538461538461539,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 31,
+          "distinct_word_fraction": 0.6774193548387096,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 22,
+          "distinct_word_fraction": 0.7727272727272727,
+          "repeated_trigram_fraction": 0.05
+        }
+      ]
+    },
+    {
+      "step": 195000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 24,
+          "distinct_word_fraction": 0.8333333333333334,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 14,
+          "distinct_word_fraction": 0.5,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 35,
+          "distinct_word_fraction": 0.9142857142857143,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 37,
+          "distinct_word_fraction": 0.7027027027027027,
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "step": 195313,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 37,
+          "distinct_word_fraction": 0.6486486486486487,
+          "repeated_trigram_fraction": 0.02857142857142857
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 27,
+          "distinct_word_fraction": 0.7777777777777778,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 27,
+          "distinct_word_fraction": 0.6666666666666666,
+          "repeated_trigram_fraction": 0.08
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 27,
+          "distinct_word_fraction": 0.6666666666666666,
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "step": 6000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "words": 25,
+          "distinct_word_fraction": 0.84,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "The Moon is",
+          "words": 41,
+          "distinct_word_fraction": 0.6829268292682927,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "words": 17,
+          "distinct_word_fraction": 0.8823529411764706,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "words": 27,
+          "distinct_word_fraction": 0.8148148148148148,
+          "repeated_trigram_fraction": 0.0
+        }
+      ]
+    }
+  ]
+}
