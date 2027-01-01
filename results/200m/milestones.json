@@ -1,0 +1,82 @@
+[
+  {
+    "target_million": 6.144,
+    "step": 6000,
+    "tokens_seen": 6144000,
+    "status": "recorded",
+    "metrics": {
+      "step": "6000",
+      "tokens_seen": "6144000",
+      "train_loss": "",
+      "validation_loss": "4.543965369462967",
+      "validation_perplexity": "94.06305633616128",
+      "validation_top1_accuracy": "0.2261962890625",
+      "train_tokens_per_second": "",
+      "mean_step_seconds": "",
+      "peak_memory_gib": "",
+      "training_seconds": "",
+      "learning_rate": ""
+    },
+    "generation": {
+      "step": 6000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "completion": " . This was to be the first time , which was built on 150 and the Ironzea ( the Ryosligo ) . \n\n = = = Pressing = = \n\n The Lower Voice of AV. Fairman ( Sahu",
+          "generated_tokens": 60,
+          "seconds": 0.24727183300274191,
+          "tokens_per_second": 242.6479363678057,
+          "first_token_seconds": 0.0071559999996679835
+        },
+        {
+          "prompt": "The Moon is",
+          "completion": " a small cel of the water and the upper side of M @-@ 77 . The other was still unfined by the same time , was to fast the water . The druce was also also known as aft of the crisb . \n An \" The Galent",
+          "generated_tokens": 60,
+          "seconds": 0.11988874999951804,
+          "tokens_per_second": 500.46397180920815,
+          "first_token_seconds": 0.002690166002139449
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "completion": " the Rowlonelodas and Bolan ( Raino ) which had previously a vomedenosaurant , the Menujirou ( Nicaoza ( 1976 ) . The Mobezini ( 1973 )",
+          "generated_tokens": 60,
+          "seconds": 0.10855266699945787,
+          "tokens_per_second": 552.727092373508,
+          "first_token_seconds": 0.0016282079959637485
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "completion": " has been in which components . \n In the other article , the psexts of the GMUN , as AMO , for the AS @-@ 0 @-@ 8MO , and @-@ 1 @-@ 6 @-@ 409 @-@ 9 . \n\n = = = Re",
+          "generated_tokens": 60,
+          "seconds": 0.10258487499959301,
+          "tokens_per_second": 584.8815432122722,
+          "first_token_seconds": 0.0016568339997320436
+        }
+      ]
+    }
+  },
+  {
+    "target_million": 25,
+    "step": 25000,
+    "tokens_seen": 25600000,
+    "status": "pending"
+  },
+  {
+    "target_million": 50,
+    "step": 50000,
+    "tokens_seen": 51200000,
+    "status": "pending"
+  },
+  {
+    "target_million": 100,
+    "step": 100000,
+    "tokens_seen": 102400000,
+    "status": "pending"
+  },
+  {
+    "target_million": 200,
+    "step": 195313,
+    "tokens_seen": 200000512,
+    "status": "pending"
+  }
+]
