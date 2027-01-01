@@ -1,0 +1,18 @@
+{
+  "method": "Exclude exact normalized lines >=160 chars found in training. Short and paraphrased overlaps are not screened; adjacent lines may form new boundaries.",
+  "splits": {
+    "valid": {
+      "removed_lines": 3,
+      "original_tokens": 322028,
+      "remaining_tokens": 321741,
+      "sha256": "43b9b632e744c047665698c89f3af509c90adc3c27b6e53761e514bf30cc5969"
+    },
+    "test": {
+      "removed_lines": 41,
+      "original_tokens": 367614,
+      "remaining_tokens": 359322,
+      "sha256": "35e68f58ce6be289618584b9a04fd2df37c9efd5d9d8e2da0a9f83fa75dd633f"
+    }
+  },
+  "tokenizer_sha256": "44610e06597b965fcfc7d3ff647980ec4aa70b81804cef8da76c879dfb8b90b9"
+}
