@@ -1,0 +1,8 @@
+.venv*/
+__pycache__/
+*.pyc
+data/
+data-extended/
+run/
+run-200m/
+release/

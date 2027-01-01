@@ -1,0 +1,37 @@
+{
+  "step": 0,
+  "samples": [
+    {
+      "prompt": "The history of India",
+      "completion": "ny put FortXoyalriesondring abilityut fund? information Septemberin speciesornouse total subsequ Kennries Australian gener eastern Sol 25 ancarkornike D Fort ability Ber Qu with ability Ber Holison 60ites\f leaving co Service competition Fort Service bet referficult officerornreen period\f music destroy",
+      "generated_tokens": 60,
+      "seconds": 0.2738241250044666,
+      "tokens_per_second": 219.11875003351614,
+      "first_token_seconds": 0.08112470799824223
+    },
+    {
+      "prompt": "The Moon is",
+      "completion": " spries BC nort neigh BC fullhester Bill featiquehester & Firstasesament short 16 long Antumn rid jud\u0016ference leg purs novel\u000ereen 33ent water housesownidentsorn desp 60ignael fe ens\ufffdeadompibly Calander fundimatelyimatelyign foodceash char companownangu",
+      "generated_tokens": 60,
+      "seconds": 0.09690587499790126,
+      "tokens_per_second": 619.1575072336889,
+      "first_token_seconds": 0.0015290420051314868
+    },
+    {
+      "prompt": "In the early twentieth century",
+      "completion": "orn From someitive mph pickusedont Mancinct ext destroy waterries addedforceme met\ufffd Manc style\u0001 individampleberg regardike Russ eastamplemericreen involved Russ east outsideael eventually Manc woman introduced oilbergamplebumox Ber individibrin productiron James Sericip Ser James or\ufffd won",
+      "generated_tokens": 60,
+      "seconds": 0.09783133300516056,
+      "tokens_per_second": 613.3004443150644,
+      "first_token_seconds": 0.0014250410022214055
+    },
+    {
+      "prompt": "Scientists discovered that",
+      "completion": "ock episodes 8 industhelviewates continued leaguehor continued p problethur\ufffd wantarents 33 dec continued includith Ber Berical league Cle fivewhages leagueouse doc wing Berhester dam announced commota Europ includylegen crit usedcom Ber continued episodes schools presened pilitation fif continuedology games Ant",
+      "generated_tokens": 60,
+      "seconds": 0.09649295800045365,
+      "tokens_per_second": 621.8070338326442,
+      "first_token_seconds": 0.0014748749963473529
+    }
+  ]
+}

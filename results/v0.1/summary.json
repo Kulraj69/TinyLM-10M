@@ -1,0 +1,69 @@
+{
+  "status": "completed_step_budget",
+  "parameters": 9999040,
+  "step": 6000,
+  "tokens_seen": 6144000,
+  "training_seconds": 319.11273872102174,
+  "average_train_tokens_per_second": 19253.383693251042,
+  "initial_validation": {
+    "loss": 8.398126780986786,
+    "perplexity": 4438.744215111786,
+    "top1_accuracy": 0.0006103515625,
+    "unigram_loss": 6.941317565234894,
+    "eval_tokens": 16384
+  },
+  "final_validation": {
+    "loss": 4.543965369462967,
+    "perplexity": 94.06305633616128,
+    "top1_accuracy": 0.2261962890625,
+    "unigram_loss": 6.941317565234894,
+    "eval_tokens": 16384
+  },
+  "test": {
+    "loss": 4.514990955591202,
+    "perplexity": 91.37673957006356,
+    "top1_accuracy": 0.22821044921875,
+    "unigram_loss": 6.917008321032727,
+    "eval_tokens": 16384
+  },
+  "peak_memory_gib_session": 0.5659022759646177,
+  "causality_max_error": 0.0,
+  "checkpoint": "checkpoint-0006000",
+  "generation": {
+    "step": 6000,
+    "samples": [
+      {
+        "prompt": "The history of India",
+        "completion": " . This was to be the first time , which was built on 150 and the Ironzea ( the Ryosligo ) . \n\n = = = Pressing = = \n\n The Lower Voice of AV. Fairman ( Sahu",
+        "generated_tokens": 60,
+        "seconds": 0.11218866700073704,
+        "tokens_per_second": 534.8133782497462,
+        "first_token_seconds": 0.013545000001613516
+      },
+      {
+        "prompt": "The Moon is",
+        "completion": " a small cel of the water and the upper side of M @-@ 77 . The other was still unfined by the same time , was to fast the water . The druce was also also known as aft of the crisb . \n An \" The Galent",
+        "generated_tokens": 60,
+        "seconds": 0.0973008330038283,
+        "tokens_per_second": 616.6442583039274,
+        "first_token_seconds": 0.0018009580016951077
+      },
+      {
+        "prompt": "In the early twentieth century",
+        "completion": " the Rowlonelodas and Bolan ( Raino ) which had previously a vomedenosaurant , the Menujirou ( Nicaoza ( 1976 ) . The Mobezini ( 1973 )",
+        "generated_tokens": 60,
+        "seconds": 0.09838012499676552,
+        "tokens_per_second": 609.8792820396665,
+        "first_token_seconds": 0.0014647499992861412
+      },
+      {
+        "prompt": "Scientists discovered that",
+        "completion": " has been in which components . \n In the other article , the psexts of the GMUN , as AMO , for the AS @-@ 0 @-@ 8MO , and @-@ 1 @-@ 6 @-@ 409 @-@ 9 . \n\n = = = Re",
+        "generated_tokens": 60,
+        "seconds": 0.09705762500379933,
+        "tokens_per_second": 618.1894518606991,
+        "first_token_seconds": 0.0014976660022512078
+      }
+    ]
+  }
+}

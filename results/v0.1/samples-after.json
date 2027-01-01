@@ -1,0 +1,37 @@
+{
+  "step": 6000,
+  "samples": [
+    {
+      "prompt": "The history of India",
+      "completion": " . This was to be the first time , which was built on 150 and the Ironzea ( the Ryosligo ) . \n\n = = = Pressing = = \n\n The Lower Voice of AV. Fairman ( Sahu",
+      "generated_tokens": 60,
+      "seconds": 0.11218866700073704,
+      "tokens_per_second": 534.8133782497462,
+      "first_token_seconds": 0.013545000001613516
+    },
+    {
+      "prompt": "The Moon is",
+      "completion": " a small cel of the water and the upper side of M @-@ 77 . The other was still unfined by the same time , was to fast the water . The druce was also also known as aft of the crisb . \n An \" The Galent",
+      "generated_tokens": 60,
+      "seconds": 0.0973008330038283,
+      "tokens_per_second": 616.6442583039274,
+      "first_token_seconds": 0.0018009580016951077
+    },
+    {
+      "prompt": "In the early twentieth century",
+      "completion": " the Rowlonelodas and Bolan ( Raino ) which had previously a vomedenosaurant , the Menujirou ( Nicaoza ( 1976 ) . The Mobezini ( 1973 )",
+      "generated_tokens": 60,
+      "seconds": 0.09838012499676552,
+      "tokens_per_second": 609.8792820396665,
+      "first_token_seconds": 0.0014647499992861412
+    },
+    {
+      "prompt": "Scientists discovered that",
+      "completion": " has been in which components . \n In the other article , the psexts of the GMUN , as AMO , for the AS @-@ 0 @-@ 8MO , and @-@ 1 @-@ 6 @-@ 409 @-@ 9 . \n\n = = = Re",
+      "generated_tokens": 60,
+      "seconds": 0.09705762500379933,
+      "tokens_per_second": 618.1894518606991,
+      "first_token_seconds": 0.0014976660022512078
+    }
+  ]
+}
