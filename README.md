@@ -60,7 +60,7 @@ This is an unedited excerpt, not a factual answer. The pilot is undertrained, wi
 
 The next experiment is configured to continue the exact pilot checkpoint, not initialize new weights. It expands the training data to both complete official WikiText-103 train shards, verifies the original prefix, and preserves the tokenizer and validation/test binaries byte-for-byte. It resumes AdamW state and the global step counter, uses a 1,000-step gradual warm-up into a lower learning rate of 3e-4, and cosine decays through 195,313 total updates (200,000,512 total token positions). Fixed-prompt generation samples are saved every 5,000 steps; validation every 1,000; checkpoints every 2,000.
 
-**Status: prepared; no 200M-token result is claimed until execution and validation are complete.** At pilot throughput, approximately 2h 48m of additional training-step time, excluding preparation, evaluation and checkpoint overhead. The number of sampled token positions includes repetitions and is not the number of unique tokens.
+**Status: running on the original M4 Mac mini.** Full official train split prepared: 153,819,191 BPE tokens (both shards); prefix, tokenizer and held-out hashes verified. See [initial continuation metrics snapshot](results/200m/metrics-snapshot.csv) and [expanded dataset provenance](results/200m/dataset.json). No final 200M result is claimed until training completes. At pilot throughput, approximately 2h 48m of additional training-step time, excluding preparation, evaluation and checkpoint overhead. The number of sampled token positions includes repetitions and is not the number of unique tokens.
 
 Run in the original Mac workspace with the pilot artifacts and data available:
 ```bash
@@ -74,6 +74,7 @@ Run in the original Mac workspace with the pilot artifacts and data available:
 - [Actual pilot metrics](results/v0.1/metrics.csv)
 - [Pilot summary](results/v0.1/summary.json)
 - [Dataset provenance and hashes](results/v0.1/dataset.json)
+- [v0.1 release: actual weights and optimizer](https://github.com/Kulraj69/TinyLM-10M/releases/tag/v0.1)
 - [Checkpoint hashes](results/v0.1/CHECKSUMS.sha256)
 - `tokenizer.json`: exact trained tokenizer.
 - `train.py`, `prepare_data.py`, `extend_data.py`: implementation.
