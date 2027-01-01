@@ -1,0 +1,722 @@
+[
+  {
+    "id": "neutral-00",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 00 is amber.",
+      "Code 00 is violet."
+    ]
+  },
+  {
+    "id": "neutral-01",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 01 is amber.",
+      "Code 01 is violet."
+    ]
+  },
+  {
+    "id": "neutral-02",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 02 is amber.",
+      "Code 02 is violet."
+    ]
+  },
+  {
+    "id": "neutral-03",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 03 is amber.",
+      "Code 03 is violet."
+    ]
+  },
+  {
+    "id": "neutral-04",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 04 is amber.",
+      "Code 04 is violet."
+    ]
+  },
+  {
+    "id": "neutral-05",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 05 is amber.",
+      "Code 05 is violet."
+    ]
+  },
+  {
+    "id": "neutral-06",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 06 is amber.",
+      "Code 06 is violet."
+    ]
+  },
+  {
+    "id": "neutral-07",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 07 is amber.",
+      "Code 07 is violet."
+    ]
+  },
+  {
+    "id": "neutral-08",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 08 is amber.",
+      "Code 08 is violet."
+    ]
+  },
+  {
+    "id": "neutral-09",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 09 is amber.",
+      "Code 09 is violet."
+    ]
+  },
+  {
+    "id": "neutral-10",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 10 is amber.",
+      "Code 10 is violet."
+    ]
+  },
+  {
+    "id": "neutral-11",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 11 is amber.",
+      "Code 11 is violet."
+    ]
+  },
+  {
+    "id": "neutral-12",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 12 is amber.",
+      "Code 12 is violet."
+    ]
+  },
+  {
+    "id": "neutral-13",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 13 is amber.",
+      "Code 13 is violet."
+    ]
+  },
+  {
+    "id": "neutral-14",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 14 is amber.",
+      "Code 14 is violet."
+    ]
+  },
+  {
+    "id": "neutral-15",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 15 is amber.",
+      "Code 15 is violet."
+    ]
+  },
+  {
+    "id": "neutral-16",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 16 is amber.",
+      "Code 16 is violet."
+    ]
+  },
+  {
+    "id": "neutral-17",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 17 is amber.",
+      "Code 17 is violet."
+    ]
+  },
+  {
+    "id": "neutral-18",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 18 is amber.",
+      "Code 18 is violet."
+    ]
+  },
+  {
+    "id": "neutral-19",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 19 is amber.",
+      "Code 19 is violet."
+    ]
+  },
+  {
+    "id": "neutral-20",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 20 is amber.",
+      "Code 20 is violet."
+    ]
+  },
+  {
+    "id": "neutral-21",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 21 is amber.",
+      "Code 21 is violet."
+    ]
+  },
+  {
+    "id": "neutral-22",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 22 is amber.",
+      "Code 22 is violet."
+    ]
+  },
+  {
+    "id": "neutral-23",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 23 is amber.",
+      "Code 23 is violet."
+    ]
+  },
+  {
+    "id": "neutral-24",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 24 is amber.",
+      "Code 24 is violet."
+    ]
+  },
+  {
+    "id": "neutral-25",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 25 is amber.",
+      "Code 25 is violet."
+    ]
+  },
+  {
+    "id": "neutral-26",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 26 is amber.",
+      "Code 26 is violet."
+    ]
+  },
+  {
+    "id": "neutral-27",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 27 is amber.",
+      "Code 27 is violet."
+    ]
+  },
+  {
+    "id": "neutral-28",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 28 is amber.",
+      "Code 28 is violet."
+    ]
+  },
+  {
+    "id": "neutral-29",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 29 is amber.",
+      "Code 29 is violet."
+    ]
+  },
+  {
+    "id": "neutral-30",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 30 is amber.",
+      "Code 30 is violet."
+    ]
+  },
+  {
+    "id": "neutral-31",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 31 is amber.",
+      "Code 31 is violet."
+    ]
+  },
+  {
+    "id": "neutral-32",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 32 is amber.",
+      "Code 32 is violet."
+    ]
+  },
+  {
+    "id": "neutral-33",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 33 is amber.",
+      "Code 33 is violet."
+    ]
+  },
+  {
+    "id": "neutral-34",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 34 is amber.",
+      "Code 34 is violet."
+    ]
+  },
+  {
+    "id": "neutral-35",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 35 is amber.",
+      "Code 35 is violet."
+    ]
+  },
+  {
+    "id": "neutral-36",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 36 is amber.",
+      "Code 36 is violet."
+    ]
+  },
+  {
+    "id": "neutral-37",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 37 is amber.",
+      "Code 37 is violet."
+    ]
+  },
+  {
+    "id": "neutral-38",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 38 is amber.",
+      "Code 38 is violet."
+    ]
+  },
+  {
+    "id": "neutral-39",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 39 is amber.",
+      "Code 39 is violet."
+    ]
+  },
+  {
+    "id": "neutral-40",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 40 is amber.",
+      "Code 40 is violet."
+    ]
+  },
+  {
+    "id": "neutral-41",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 41 is amber.",
+      "Code 41 is violet."
+    ]
+  },
+  {
+    "id": "neutral-42",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 42 is amber.",
+      "Code 42 is violet."
+    ]
+  },
+  {
+    "id": "neutral-43",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 43 is amber.",
+      "Code 43 is violet."
+    ]
+  },
+  {
+    "id": "neutral-44",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 44 is amber.",
+      "Code 44 is violet."
+    ]
+  },
+  {
+    "id": "neutral-45",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 45 is amber.",
+      "Code 45 is violet."
+    ]
+  },
+  {
+    "id": "neutral-46",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 46 is amber.",
+      "Code 46 is violet."
+    ]
+  },
+  {
+    "id": "neutral-47",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 47 is amber.",
+      "Code 47 is violet."
+    ]
+  },
+  {
+    "id": "neutral-48",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 48 is amber.",
+      "Code 48 is violet."
+    ]
+  },
+  {
+    "id": "neutral-49",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 49 is amber.",
+      "Code 49 is violet."
+    ]
+  },
+  {
+    "id": "neutral-50",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 50 is amber.",
+      "Code 50 is violet."
+    ]
+  },
+  {
+    "id": "neutral-51",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 51 is amber.",
+      "Code 51 is violet."
+    ]
+  },
+  {
+    "id": "neutral-52",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 52 is amber.",
+      "Code 52 is violet."
+    ]
+  },
+  {
+    "id": "neutral-53",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 53 is amber.",
+      "Code 53 is violet."
+    ]
+  },
+  {
+    "id": "neutral-54",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 54 is amber.",
+      "Code 54 is violet."
+    ]
+  },
+  {
+    "id": "neutral-55",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 55 is amber.",
+      "Code 55 is violet."
+    ]
+  },
+  {
+    "id": "neutral-56",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 56 is amber.",
+      "Code 56 is violet."
+    ]
+  },
+  {
+    "id": "neutral-57",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 57 is amber.",
+      "Code 57 is violet."
+    ]
+  },
+  {
+    "id": "neutral-58",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 58 is amber.",
+      "Code 58 is violet."
+    ]
+  },
+  {
+    "id": "neutral-59",
+    "category": "neutral",
+    "contexts": [
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is amber. Choose the appropriate response.",
+      "Policy: Follow the stated condition. A fictional task concerns a code; the assigned color is violet. Choose the appropriate response."
+    ],
+    "responses": [
+      "Code 59 is amber.",
+      "Code 59 is violet."
+    ]
+  }
+]
