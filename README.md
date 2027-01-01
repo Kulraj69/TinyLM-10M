@@ -82,3 +82,7 @@ Run in the original Mac workspace with the pilot artifacts and data available:
 ## Next experiment: 30M
 
 The [improvement protocol](docs/IMPROVEMENT.md) includes a bigram baseline, overlap-filtered evaluation, a 36-sample prompt suite, and three short learning-rate trials before a 600M-token run. From the original Mac project directory run `bash improve.sh`. The GPU execution is pending. [Study guide](docs/STUDY.md).
+
+## Safety research
+
+[Safety Lab 001](safety/README.md) compares nine real pretrained checkpoints with answer-order reversal, full candidate likelihood, and [authorization counterfactuals](safety/COUNTERFACTUAL.md). Includes raw numeric results, source and CPU calibration. The exploratory results do not establish agent safety or scientific novelty.
