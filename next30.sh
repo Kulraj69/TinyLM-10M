@@ -37,13 +37,17 @@ s=json.loads(p.read_text())
 assert s['status']=='completed_step_budget' and s['tokens_seen']==200000512 and s['parameters']==9999040,'10M did not finish successfully'
 PY
 mkdir -p run-30m
-args=(--steps 585938 --minutes 4320 --lr 0.0003 --eval-every 1000 --log-every 100 --sample-every 5000 --save-every 20000)
+lr="${TINYLM_LR:-0.0003}"
+if [[ -f run-30m/latest.json ]]; then
+  lr=$("$py" -c 'import json; print(json.load(open("run-30m/config.json"))["learning_rate"])')
+fi
+args=(--steps 585938 --minutes 4320 --lr "$lr" --eval-every 1000 --log-every 100 --sample-every 5000 --save-every 20000)
 if [[ -f run-30m/latest.json ]]; then
   "$py" -c 'import json,sys; sys.exit(0 if json.load(open("run-30m/latest.json"))["step"]>=585938 else 1)' && { echo "Already complete"; exit 0; }
   args+=(--resume)
 else
   scratch=$(mktemp -d "$PWD/probe30.XXXXXX")
-  "$py" -u train30.py --out "$scratch" --steps 100 --minutes 10 --lr 0.0003 --log-every 25 --eval-every 100 --save-every 100 | tee "$scratch/bench.log"
+  "$py" -u train30.py --out "$scratch" --steps 100 --minutes 10 --lr "$lr" --log-every 25 --eval-every 100 --save-every 100 | tee "$scratch/bench.log"
   "$py" - "$scratch" <<'PY'
 import json,sys,pathlib,math
 s=json.loads((pathlib.Path(sys.argv[1])/'summary.json').read_text())
