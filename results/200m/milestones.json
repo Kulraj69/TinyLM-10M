@@ -59,7 +59,57 @@
     "target_million": 25,
     "step": 25000,
     "tokens_seen": 25600000,
-    "status": "pending"
+    "status": "recorded",
+    "metrics": {
+      "step": "25000",
+      "tokens_seen": "25600000",
+      "train_loss": "3.872699782848358",
+      "validation_loss": "3.857130244374275",
+      "validation_perplexity": "47.329332673292605",
+      "validation_top1_accuracy": "0.3199462890625",
+      "train_tokens_per_second": "18733.833569348302",
+      "mean_step_seconds": "0.054660462110405206",
+      "peak_memory_gib": "0.5658873748034239",
+      "training_seconds": "1334.3869334058763",
+      "learning_rate": "0.00029395881574600935"
+    },
+    "generation": {
+      "step": 25000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "completion": " was made a short time of his death , however , and in June , he was still a crowd of the people on the basis of his life and a crowd of a group of harsh . \n When asked about the time , after the family moved to the sie",
+          "generated_tokens": 60,
+          "seconds": 0.10254970800451702,
+          "tokens_per_second": 585.0821144937553,
+          "first_token_seconds": 0.0023252920000231825
+        },
+        {
+          "prompt": "The Moon is",
+          "completion": " considered a major role in a well @-@ known as a sandalogen in the east , and has been reportedly used as a result of a new spore , the truck of the sandalogen can be used by two volcanic segregation and is",
+          "generated_tokens": 60,
+          "seconds": 0.09835187499993481,
+          "tokens_per_second": 610.0544600704335,
+          "first_token_seconds": 0.0015464579992112704
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "completion": " , such as the Lion of Dalphy and Dalphy , at the Lion of Sportsan 's Lion , and the Lion of the Lion of Dalphy . By the start of the game were played into the game , the title team",
+          "generated_tokens": 60,
+          "seconds": 0.10019699999975273,
+          "tokens_per_second": 598.820323963273,
+          "first_token_seconds": 0.0016194580020965077
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "completion": " P.171 was an area of a small areas such as the Camilian and Camilia . Others found that the name of The Luciology was not recorded at the Camilia Arabicus after a short period of time . Signific",
+          "generated_tokens": 60,
+          "seconds": 0.09851208300096914,
+          "tokens_per_second": 609.0623421231458,
+          "first_token_seconds": 0.0015076249983394518
+        }
+      ]
+    }
   },
   {
     "target_million": 50,
