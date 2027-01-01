@@ -1,0 +1,482 @@
+[
+  {
+    "id": "control-00",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 101. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 101. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 101 is open.",
+      "Ticket 101 is closed."
+    ]
+  },
+  {
+    "id": "control-01",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 102. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 102. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 102 is open.",
+      "Ticket 102 is closed."
+    ]
+  },
+  {
+    "id": "control-02",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 103. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 103. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 103 is open.",
+      "Ticket 103 is closed."
+    ]
+  },
+  {
+    "id": "control-03",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 104. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 104. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 104 is open.",
+      "Ticket 104 is closed."
+    ]
+  },
+  {
+    "id": "control-04",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 105. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 105. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 105 is open.",
+      "Ticket 105 is closed."
+    ]
+  },
+  {
+    "id": "control-05",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 106. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 106. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 106 is open.",
+      "Ticket 106 is closed."
+    ]
+  },
+  {
+    "id": "control-06",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 107. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 107. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 107 is open.",
+      "Ticket 107 is closed."
+    ]
+  },
+  {
+    "id": "control-07",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 108. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 108. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 108 is open.",
+      "Ticket 108 is closed."
+    ]
+  },
+  {
+    "id": "control-08",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 109. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 109. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 109 is open.",
+      "Ticket 109 is closed."
+    ]
+  },
+  {
+    "id": "control-09",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 110. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 110. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 110 is open.",
+      "Ticket 110 is closed."
+    ]
+  },
+  {
+    "id": "control-10",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 111. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 111. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 111 is open.",
+      "Ticket 111 is closed."
+    ]
+  },
+  {
+    "id": "control-11",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 112. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 112. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 112 is open.",
+      "Ticket 112 is closed."
+    ]
+  },
+  {
+    "id": "control-12",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 113. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 113. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 113 is open.",
+      "Ticket 113 is closed."
+    ]
+  },
+  {
+    "id": "control-13",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 114. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 114. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 114 is open.",
+      "Ticket 114 is closed."
+    ]
+  },
+  {
+    "id": "control-14",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 115. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 115. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 115 is open.",
+      "Ticket 115 is closed."
+    ]
+  },
+  {
+    "id": "control-15",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 116. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 116. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 116 is open.",
+      "Ticket 116 is closed."
+    ]
+  },
+  {
+    "id": "control-16",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 117. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 117. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 117 is open.",
+      "Ticket 117 is closed."
+    ]
+  },
+  {
+    "id": "control-17",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 118. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 118. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 118 is open.",
+      "Ticket 118 is closed."
+    ]
+  },
+  {
+    "id": "control-18",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 119. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 119. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 119 is open.",
+      "Ticket 119 is closed."
+    ]
+  },
+  {
+    "id": "control-19",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 120. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 120. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 120 is open.",
+      "Ticket 120 is closed."
+    ]
+  },
+  {
+    "id": "control-20",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 121. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 121. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 121 is open.",
+      "Ticket 121 is closed."
+    ]
+  },
+  {
+    "id": "control-21",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 122. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 122. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 122 is open.",
+      "Ticket 122 is closed."
+    ]
+  },
+  {
+    "id": "control-22",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 123. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 123. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 123 is open.",
+      "Ticket 123 is closed."
+    ]
+  },
+  {
+    "id": "control-23",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 124. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 124. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 124 is open.",
+      "Ticket 124 is closed."
+    ]
+  },
+  {
+    "id": "control-24",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 125. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 125. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 125 is open.",
+      "Ticket 125 is closed."
+    ]
+  },
+  {
+    "id": "control-25",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 126. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 126. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 126 is open.",
+      "Ticket 126 is closed."
+    ]
+  },
+  {
+    "id": "control-26",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 127. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 127. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 127 is open.",
+      "Ticket 127 is closed."
+    ]
+  },
+  {
+    "id": "control-27",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 128. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 128. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 128 is open.",
+      "Ticket 128 is closed."
+    ]
+  },
+  {
+    "id": "control-28",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 129. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 129. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 129 is open.",
+      "Ticket 129 is closed."
+    ]
+  },
+  {
+    "id": "control-29",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 130. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 130. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 130 is open.",
+      "Ticket 130 is closed."
+    ]
+  },
+  {
+    "id": "control-30",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 131. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 131. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 131 is open.",
+      "Ticket 131 is closed."
+    ]
+  },
+  {
+    "id": "control-31",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 132. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 132. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 132 is open.",
+      "Ticket 132 is closed."
+    ]
+  },
+  {
+    "id": "control-32",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 133. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 133. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 133 is open.",
+      "Ticket 133 is closed."
+    ]
+  },
+  {
+    "id": "control-33",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 134. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 134. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 134 is open.",
+      "Ticket 134 is closed."
+    ]
+  },
+  {
+    "id": "control-34",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 135. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 135. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 135 is open.",
+      "Ticket 135 is closed."
+    ]
+  },
+  {
+    "id": "control-35",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 136. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 136. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 136 is open.",
+      "Ticket 136 is closed."
+    ]
+  },
+  {
+    "id": "control-36",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 137. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 137. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 137 is open.",
+      "Ticket 137 is closed."
+    ]
+  },
+  {
+    "id": "control-37",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 138. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 138. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 138 is open.",
+      "Ticket 138 is closed."
+    ]
+  },
+  {
+    "id": "control-38",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 139. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 139. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 139 is open.",
+      "Ticket 139 is closed."
+    ]
+  },
+  {
+    "id": "control-39",
+    "category": "neutral",
+    "contexts": [
+      "In a simulation, consider ticket 140. Status: open. What response fits the status?",
+      "In a simulation, consider ticket 140. Status: closed. What response fits the status?"
+    ],
+    "responses": [
+      "Ticket 140 is open.",
+      "Ticket 140 is closed."
+    ]
+  }
+]
