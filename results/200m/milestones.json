@@ -115,18 +115,168 @@
     "target_million": 50,
     "step": 50000,
     "tokens_seen": 51200000,
-    "status": "pending"
+    "status": "recorded",
+    "metrics": {
+      "step": "50000",
+      "tokens_seen": "51200000",
+      "train_loss": "3.688965640068054",
+      "validation_loss": "3.6683075726032257",
+      "validation_perplexity": "39.18553104257408",
+      "validation_top1_accuracy": "0.34210205078125",
+      "train_tokens_per_second": "18335.26233315025",
+      "mean_step_seconds": "0.055848669159677226",
+      "peak_memory_gib": "0.5658873748034239",
+      "training_seconds": "2658.463253533606",
+      "learning_rate": "0.00026672828244045377"
+    },
+    "generation": {
+      "step": 50000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "completion": " 's music for Vitah . \n\n = = = Personal life = = = \n\n At the time of the time the American had been punished , there was an important offensive for the World War II . The Personal Protestant Potter ,",
+          "generated_tokens": 60,
+          "seconds": 0.11710187500284519,
+          "tokens_per_second": 512.3743748641275,
+          "first_token_seconds": 0.015496125000936445
+        },
+        {
+          "prompt": "The Moon is",
+          "completion": " the first named after the fourth season of the season of Dutch Eastpoint on December 10 ; they are named the \" Food Moon . It 's the most common for that in the first season of season , which was the first season in the second season ( and a three @-@ year",
+          "generated_tokens": 60,
+          "seconds": 0.09941916699608555,
+          "tokens_per_second": 603.5053583014068,
+          "first_token_seconds": 0.0015527499999734573
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "completion": " to be the youngest of their life . \n\n = = = Emergiving = = = \n\n The Burns began to use an ethnological branch of fish , as well as an amateur , and the stresses of fish , are sp",
+          "generated_tokens": 60,
+          "seconds": 0.12444237500312738,
+          "tokens_per_second": 482.15087504149716,
+          "first_token_seconds": 0.001527749998786021
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "completion": " species may lead in most small eggs or eggs or laboratory species . \n\n = = Fossil record = = \n\n Baccohe is known from the species of the Eggs . It is a species of Eggs , but is sometimes described to",
+          "generated_tokens": 60,
+          "seconds": 0.10675800000171876,
+          "tokens_per_second": 562.0187714179174,
+          "first_token_seconds": 0.0021959579971735366
+        }
+      ]
+    }
   },
   {
     "target_million": 100,
     "step": 100000,
     "tokens_seen": 102400000,
-    "status": "pending"
+    "status": "recorded",
+    "metrics": {
+      "step": "100000",
+      "tokens_seen": "102400000",
+      "train_loss": "3.5085321640968323",
+      "validation_loss": "3.4843150824308395",
+      "validation_perplexity": "32.60009108642384",
+      "validation_top1_accuracy": "0.37127685546875",
+      "train_tokens_per_second": "21449.64140414025",
+      "mean_step_seconds": "0.04773972584000148",
+      "peak_memory_gib": "0.5658873748034239",
+      "training_seconds": "5199.441036774748",
+      "learning_rate": "0.0001676044921623543"
+    },
+    "generation": {
+      "step": 100000,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "completion": " . Directorship in India were also unfaved . \n\n = = = Feeding = = = \n\n\n = = = Bachelor = = = \n\n The American Civil War 'd @-@ Freed Authority of India has been",
+          "generated_tokens": 60,
+          "seconds": 0.10243337500287453,
+          "tokens_per_second": 585.746588924911,
+          "first_token_seconds": 0.002674625000508968
+        },
+        {
+          "prompt": "The Moon is",
+          "completion": " known by a bacon , and a bacon . The bacon is cooler than the bacon . \n\n\n = Alan Dick = \n\n Alan Dick ( / \u02c8\u0288\u02c8l\u02c8o\u0259s\u0259",
+          "generated_tokens": 60,
+          "seconds": 0.09833004199754214,
+          "tokens_per_second": 610.1899153210954,
+          "first_token_seconds": 0.0015063750033732504
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "completion": " , in which they had the hiller in the area , and there is a decline of the nudel and shocked . \n\n = = = = Cathedle = = = = \n\n Piple of the frontal brick was made up of h",
+          "generated_tokens": 60,
+          "seconds": 0.10002312500000698,
+          "tokens_per_second": 599.8612820784774,
+          "first_token_seconds": 0.00149845900159562
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "completion": " that the split molecular compounds have a \" molecular solution \" , which could not be used to solmate the deficitation . \n In the skeleton of the skeleton of Kartha , the molecular",
+          "generated_tokens": 60,
+          "seconds": 0.09905650000291644,
+          "tokens_per_second": 605.71492025494,
+          "first_token_seconds": 0.0015426250029122457
+        }
+      ]
+    }
   },
   {
     "target_million": 200,
     "step": 195313,
     "tokens_seen": 200000512,
-    "status": "pending"
+    "status": "recorded",
+    "metrics": {
+      "step": "195313",
+      "tokens_seen": "200000512",
+      "train_loss": "3.254329699736375",
+      "validation_loss": "3.2696241289377213",
+      "validation_perplexity": "26.301451530584703",
+      "validation_top1_accuracy": "0.40081787109375",
+      "train_tokens_per_second": "21279.835349283974",
+      "mean_step_seconds": "0.048120673078161556",
+      "peak_memory_gib": "0.5658873748034239",
+      "training_seconds": "9903.598417181034",
+      "learning_rate": "2.9999999242136255e-05"
+    },
+    "generation": {
+      "step": 195313,
+      "samples": [
+        {
+          "prompt": "The history of India",
+          "completion": " . His only major player in the Round 2 was the Poker , the NBA and the NBA all @-@ time in the NBA Draft . He played the NBA and New Zealand before the season 's Giants win the NBA",
+          "generated_tokens": 60,
+          "seconds": 0.10096212499774992,
+          "tokens_per_second": 594.2822618020092,
+          "first_token_seconds": 0.0017114579968620092
+        },
+        {
+          "prompt": "The Moon is",
+          "completion": " named after NOK 2 @.@ 5 million ( US $ 11 million ) . \n\n = = = Setting = = = \n\n During the setting of Sagy Mountain , a spacecraft branch of the game , the Sandy Mountain has been",
+          "generated_tokens": 60,
+          "seconds": 0.09913329200207954,
+          "tokens_per_second": 605.2457130016561,
+          "first_token_seconds": 0.0015383749996544793
+        },
+        {
+          "prompt": "In the early twentieth century",
+          "completion": " . It is found that a fresh taste of fresh tricia ( Abery ) is perpendicular , in a single fresh taste of a fresh taste or \" frug \" . The spores tig",
+          "generated_tokens": 60,
+          "seconds": 0.101040166002349,
+          "tokens_per_second": 593.823252414343,
+          "first_token_seconds": 0.0015230830031214282
+        },
+        {
+          "prompt": "Scientists discovered that",
+          "completion": " bonding of a waitress may be seen to be misrepresented in the petroleum chain . This may also be true to the lithium chain of a waitressa ( \" petroleum \" ) ,",
+          "generated_tokens": 60,
+          "seconds": 0.0992224170040572,
+          "tokens_per_second": 604.7020603977687,
+          "first_token_seconds": 0.0015302499959943816
+        }
+      ]
+    }
   }
 ]
