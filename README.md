@@ -60,7 +60,7 @@ This is an unedited excerpt, not a factual answer. The pilot is undertrained, wi
 
 The next experiment is configured to continue the exact pilot checkpoint, not initialize new weights. It expands the training data to both complete official WikiText-103 train shards, verifies the original prefix, and preserves the tokenizer and validation/test binaries byte-for-byte. It resumes AdamW state and the global step counter, uses a 1,000-step gradual warm-up into a lower learning rate of 3e-4, and cosine decays through 195,313 total updates (200,000,512 total token positions). Fixed-prompt generation samples are saved every 5,000 steps; validation every 1,000; checkpoints every 2,000.
 
-**Status: running on the original M4 Mac mini.** Full official train split prepared: 153,819,191 BPE tokens (both shards); prefix, tokenizer and held-out hashes verified. See [initial continuation metrics snapshot](results/200m/metrics-snapshot.csv) and [expanded dataset provenance](results/200m/dataset.json). No final 200M result is claimed until training completes. At pilot throughput, approximately 2h 48m of additional training-step time, excluding preparation, evaluation and checkpoint overhead. The number of sampled token positions includes repetitions and is not the number of unique tokens.
+**Status: completed.** 200,000,512 sampled token positions, final validation loss 3.2696, perplexity 26.30, accuracy 40.08%; held-out test loss 3.2232, perplexity 25.11. See [complete milestones](results/200m/milestones.md), [summary](results/200m/summary.json), and [validation curve](results/200m/validation.csv). The final weights exist locally, and their SHA256 hashes are documented; final weights have not been published. The outputs remain incoherent. The [data audit](docs/IMPROVEMENT.md) found exact long-line overlap between train and evaluation splits, so these results need that qualification.
 
 Run in the original Mac workspace with the pilot artifacts and data available:
 ```bash
@@ -78,3 +78,7 @@ Run in the original Mac workspace with the pilot artifacts and data available:
 - [Checkpoint hashes](results/v0.1/CHECKSUMS.sha256)
 - `tokenizer.json`: exact trained tokenizer.
 - `train.py`, `prepare_data.py`, `extend_data.py`: implementation.
+
+## Next experiment: 30M
+
+The [improvement protocol](docs/IMPROVEMENT.md) includes a bigram baseline, overlap-filtered evaluation, a 36-sample prompt suite, and three short learning-rate trials before a 600M-token run. From the original Mac project directory run `bash improve.sh`. The GPU execution is pending. [Study guide](docs/STUDY.md).
