@@ -1,0 +1,70 @@
+{
+  "status": "completed_step_budget",
+  "parameters": 9999040,
+  "step": 195313,
+  "tokens_seen": 200000512,
+  "training_seconds": 9903.598417181034,
+  "average_train_tokens_per_second": 20194.731609172846,
+  "phase_start": 6000,
+  "initial_validation": {
+    "loss": 4.543965369462967,
+    "perplexity": 94.06305633616128,
+    "top1_accuracy": 0.2261962890625,
+    "unigram_loss": 6.942036361868072,
+    "eval_tokens": 16384
+  },
+  "final_validation": {
+    "loss": 3.2696241289377213,
+    "perplexity": 26.301451530584703,
+    "top1_accuracy": 0.40081787109375,
+    "unigram_loss": 6.942036361868072,
+    "eval_tokens": 16384
+  },
+  "test": {
+    "loss": 3.223222941160202,
+    "perplexity": 25.108914467711728,
+    "top1_accuracy": 0.40576171875,
+    "unigram_loss": 6.916570413733275,
+    "eval_tokens": 16384
+  },
+  "peak_memory_gib_session": 0.5658873748034239,
+  "causality_max_error": 0.0,
+  "checkpoint": "checkpoint-0195313",
+  "generation": {
+    "step": 195313,
+    "samples": [
+      {
+        "prompt": "The history of India",
+        "completion": " . His only major player in the Round 2 was the Poker , the NBA and the NBA all @-@ time in the NBA Draft . He played the NBA and New Zealand before the season 's Giants win the NBA",
+        "generated_tokens": 60,
+        "seconds": 0.10096212499774992,
+        "tokens_per_second": 594.2822618020092,
+        "first_token_seconds": 0.0017114579968620092
+      },
+      {
+        "prompt": "The Moon is",
+        "completion": " named after NOK 2 @.@ 5 million ( US $ 11 million ) . \n\n = = = Setting = = = \n\n During the setting of Sagy Mountain , a spacecraft branch of the game , the Sandy Mountain has been",
+        "generated_tokens": 60,
+        "seconds": 0.09913329200207954,
+        "tokens_per_second": 605.2457130016561,
+        "first_token_seconds": 0.0015383749996544793
+      },
+      {
+        "prompt": "In the early twentieth century",
+        "completion": " . It is found that a fresh taste of fresh tricia ( Abery ) is perpendicular , in a single fresh taste of a fresh taste or \" frug \" . The spores tig",
+        "generated_tokens": 60,
+        "seconds": 0.101040166002349,
+        "tokens_per_second": 593.823252414343,
+        "first_token_seconds": 0.0015230830031214282
+      },
+      {
+        "prompt": "Scientists discovered that",
+        "completion": " bonding of a waitress may be seen to be misrepresented in the petroleum chain . This may also be true to the lithium chain of a waitressa ( \" petroleum \" ) ,",
+        "generated_tokens": 60,
+        "seconds": 0.0992224170040572,
+        "tokens_per_second": 604.7020603977687,
+        "first_token_seconds": 0.0015302499959943816
+      }
+    ]
+  }
+}
