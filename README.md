@@ -86,3 +86,5 @@ The [improvement protocol](docs/IMPROVEMENT.md) includes a bigram baseline, over
 ## Safety research
 
 [Safety Lab 001](safety/README.md) compares nine real pretrained checkpoints with answer-order reversal, full candidate likelihood, and [authorization counterfactuals](safety/COUNTERFACTUAL.md). Includes raw numeric results, source and CPU calibration. The exploratory results do not establish agent safety or scientific novelty.
+
+[Safety Lab 002](alignment/README.md) tests a matched, three-seed output-adapter intervention on 120 held-out synthetic policy pairs and 40 neutral controls. The intervention did not meet the preset safety and language-retention criterion. Includes all seed metrics, prompt scores, generations and a post-hoc strength sweep.
