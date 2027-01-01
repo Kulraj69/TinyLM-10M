@@ -7,7 +7,7 @@ Validation uses the same held-out split; loss is natural-log cross-entropy. For 
 | Target | Actual tokens | Step | Validation loss | Perplexity | Top-1 | Status |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
 | 6.144M | 6,144,000 | 6,000 | 4.5440 | 94.06 | 22.62% | recorded |
-| 25M | 25,600,000 | 25,000 | — | — | — | pending |
+| 25M | 25,600,000 | 25,000 | 3.8571 | 47.33 | 31.99% | recorded |
 | 50M | 51,200,000 | 50,000 | — | — | — | pending |
 | 100M | 102,400,000 | 100,000 | — | — | — | pending |
 | 200M | 200,000,512 | 195,313 | — | — | — | pending |
@@ -48,4 +48,31 @@ Identical four prompts, seed 123–126 respectively, temperature 0.8, top-k 40, 
  In the other article , the psexts of the GMUN , as AMO , for the AS @-@ 0 @-@ 8MO , and @-@ 1 @-@ 6 @-@ 409 @-@ 9 . 
 
  = = = Re
+~~~~
+
+### 25M target — 25,600,000 tokens
+
+**Prompt:** The history of India
+
+~~~~text
+ was made a short time of his death , however , and in June , he was still a crowd of the people on the basis of his life and a crowd of a group of harsh . 
+ When asked about the time , after the family moved to the sie
+~~~~
+
+**Prompt:** The Moon is
+
+~~~~text
+ considered a major role in a well @-@ known as a sandalogen in the east , and has been reportedly used as a result of a new spore , the truck of the sandalogen can be used by two volcanic segregation and is
+~~~~
+
+**Prompt:** In the early twentieth century
+
+~~~~text
+ , such as the Lion of Dalphy and Dalphy , at the Lion of Sportsan 's Lion , and the Lion of the Lion of Dalphy . By the start of the game were played into the game , the title team
+~~~~
+
+**Prompt:** Scientists discovered that
+
+~~~~text
+ P.171 was an area of a small areas such as the Camilian and Camilia . Others found that the name of The Luciology was not recorded at the Camilia Arabicus after a short period of time . Signific
 ~~~~
