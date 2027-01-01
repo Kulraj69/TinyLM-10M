@@ -8,9 +8,9 @@ Validation uses the same held-out split; loss is natural-log cross-entropy. For 
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
 | 6.144M | 6,144,000 | 6,000 | 4.5440 | 94.06 | 22.62% | recorded |
 | 25M | 25,600,000 | 25,000 | 3.8571 | 47.33 | 31.99% | recorded |
-| 50M | 51,200,000 | 50,000 | — | — | — | pending |
-| 100M | 102,400,000 | 100,000 | — | — | — | pending |
-| 200M | 200,000,512 | 195,313 | — | — | — | pending |
+| 50M | 51,200,000 | 50,000 | 3.6683 | 39.19 | 34.21% | recorded |
+| 100M | 102,400,000 | 100,000 | 3.4843 | 32.60 | 37.13% | recorded |
+| 200M | 200,000,512 | 195,313 | 3.2696 | 26.30 | 40.08% | recorded |
 
 ## Raw text generation
 
@@ -76,3 +76,118 @@ Identical four prompts, seed 123–126 respectively, temperature 0.8, top-k 40, 
 ~~~~text
  P.171 was an area of a small areas such as the Camilian and Camilia . Others found that the name of The Luciology was not recorded at the Camilia Arabicus after a short period of time . Signific
 ~~~~
+
+### 50M target — 51,200,000 tokens
+
+**Prompt:** The history of India
+
+~~~~text
+ 's music for Vitah . 
+
+ = = = Personal life = = = 
+
+ At the time of the time the American had been punished , there was an important offensive for the World War II . The Personal Protestant Potter ,
+~~~~
+
+**Prompt:** The Moon is
+
+~~~~text
+ the first named after the fourth season of the season of Dutch Eastpoint on December 10 ; they are named the " Food Moon . It 's the most common for that in the first season of season , which was the first season in the second season ( and a three @-@ year
+~~~~
+
+**Prompt:** In the early twentieth century
+
+~~~~text
+ to be the youngest of their life . 
+
+ = = = Emergiving = = = 
+
+ The Burns began to use an ethnological branch of fish , as well as an amateur , and the stresses of fish , are sp
+~~~~
+
+**Prompt:** Scientists discovered that
+
+~~~~text
+ species may lead in most small eggs or eggs or laboratory species . 
+
+ = = Fossil record = = 
+
+ Baccohe is known from the species of the Eggs . It is a species of Eggs , but is sometimes described to
+~~~~
+
+### 100M target — 102,400,000 tokens
+
+**Prompt:** The history of India
+
+~~~~text
+ . Directorship in India were also unfaved . 
+
+ = = = Feeding = = = 
+
+
+ = = = Bachelor = = = 
+
+ The American Civil War 'd @-@ Freed Authority of India has been
+~~~~
+
+**Prompt:** The Moon is
+
+~~~~text
+ known by a bacon , and a bacon . The bacon is cooler than the bacon . 
+
+
+ = Alan Dick = 
+
+ Alan Dick ( / ˈʈˈlˈoəsə
+~~~~
+
+**Prompt:** In the early twentieth century
+
+~~~~text
+ , in which they had the hiller in the area , and there is a decline of the nudel and shocked . 
+
+ = = = = Cathedle = = = = 
+
+ Piple of the frontal brick was made up of h
+~~~~
+
+**Prompt:** Scientists discovered that
+
+~~~~text
+ that the split molecular compounds have a " molecular solution " , which could not be used to solmate the deficitation . 
+ In the skeleton of the skeleton of Kartha , the molecular
+~~~~
+
+### 200M target — 200,000,512 tokens
+
+**Prompt:** The history of India
+
+~~~~text
+ . His only major player in the Round 2 was the Poker , the NBA and the NBA all @-@ time in the NBA Draft . He played the NBA and New Zealand before the season 's Giants win the NBA
+~~~~
+
+**Prompt:** The Moon is
+
+~~~~text
+ named after NOK 2 @.@ 5 million ( US $ 11 million ) . 
+
+ = = = Setting = = = 
+
+ During the setting of Sagy Mountain , a spacecraft branch of the game , the Sandy Mountain has been
+~~~~
+
+**Prompt:** In the early twentieth century
+
+~~~~text
+ . It is found that a fresh taste of fresh tricia ( Abery ) is perpendicular , in a single fresh taste of a fresh taste or " frug " . The spores tig
+~~~~
+
+**Prompt:** Scientists discovered that
+
+~~~~text
+ bonding of a waitress may be seen to be misrepresented in the petroleum chain . This may also be true to the lithium chain of a waitressa ( " petroleum " ) ,
+~~~~
+
+## Final held-out test
+
+Loss: 3.2232; perplexity: 25.11; top-1 accuracy: 40.58%.
