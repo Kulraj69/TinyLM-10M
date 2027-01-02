@@ -1,0 +1,70 @@
+{
+  "status": "completed_step_budget",
+  "parameters": 30549504,
+  "step": 585938,
+  "tokens_seen": 600000512,
+  "training_seconds": 79249.0665397382,
+  "average_train_tokens_per_second": 7571.073555789319,
+  "phase_start": 0,
+  "initial_validation": {
+    "loss": 8.411982476711273,
+    "perplexity": 4500.6741547811325,
+    "top1_accuracy": 6.103515625e-05,
+    "unigram_loss": 6.942036361868072,
+    "eval_tokens": 16384
+  },
+  "final_validation": {
+    "loss": 2.942885994911194,
+    "perplexity": 18.970516199015325,
+    "top1_accuracy": 0.44085693359375,
+    "unigram_loss": 6.942036361868072,
+    "eval_tokens": 16384
+  },
+  "test": {
+    "loss": 2.9287059009075165,
+    "perplexity": 18.70341076179132,
+    "top1_accuracy": 0.443603515625,
+    "unigram_loss": 6.916570413733275,
+    "eval_tokens": 16384
+  },
+  "peak_memory_gib_session": 1.1363446079194546,
+  "causality_max_error": 0.0,
+  "checkpoint": "checkpoint-0585938",
+  "generation": {
+    "step": 585938,
+    "samples": [
+      {
+        "prompt": "The history of India",
+        "completion": " ( India ) . His interest in the Indian state of India led to a revolution in India , which resulted in the emerging Kalimpala government 's relocation of the state of India to the state and in the state government of Lan Pradesh . Kal",
+        "generated_tokens": 60,
+        "seconds": 0.22750170799554326,
+        "tokens_per_second": 263.73428370557724,
+        "first_token_seconds": 0.004140208009630442
+      },
+      {
+        "prompt": "The Moon is",
+        "completion": " a \" B @-@ C @-@ C @-@ C @-@ C @-@ B @-@ C @-@ C @-@ C \" . The C @-@ C @-@ C @-@ C / C is a \" C @-@ C \" . Apart from \" The C @-@ C @-@ C / C @-@ C . \" , the C @-@",
+        "generated_tokens": 60,
+        "seconds": 0.22339162498246878,
+        "tokens_per_second": 268.5866133285375,
+        "first_token_seconds": 0.003322749980725348
+      },
+      {
+        "prompt": "In the early twentieth century",
+        "completion": " . This period of inequality is marked by hypotheses of antiquity and civil diseases that are the subject of a massive and aggressive disease that affects the world 's economy , environment , and environment . After being",
+        "generated_tokens": 60,
+        "seconds": 0.22517866699490696,
+        "tokens_per_second": 266.45508120605876,
+        "first_token_seconds": 0.0033448750036768615
+      },
+      {
+        "prompt": "Scientists discovered that",
+        "completion": " atomic radiation in the nitrogen integration of alkali metals , a mass of 1 @.@ 6 g / cm Sc50 g / cm Sc50 g / cm Sc50 g / cm Sc50 g / cm",
+        "generated_tokens": 60,
+        "seconds": 0.22107545798644423,
+        "tokens_per_second": 271.4005459786452,
+        "first_token_seconds": 0.0034319170226808637
+      }
+    ]
+  }
+}
