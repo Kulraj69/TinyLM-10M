@@ -1,0 +1,403 @@
+{
+  "step": 585938,
+  "tokens_seen": 600000512,
+  "parameters": 30549504,
+  "data_filter": {
+    "method": "Exclude exact normalized lines >=160 chars found in training. Short and paraphrased overlaps are not screened; adjacent lines may form new boundaries.",
+    "splits": {
+      "valid": {
+        "removed_lines": 3,
+        "original_tokens": 322028,
+        "remaining_tokens": 321741,
+        "sha256": "43b9b632e744c047665698c89f3af509c90adc3c27b6e53761e514bf30cc5969"
+      },
+      "test": {
+        "removed_lines": 41,
+        "original_tokens": 367614,
+        "remaining_tokens": 359322,
+        "sha256": "35e68f58ce6be289618584b9a04fd2df37c9efd5d9d8e2da0a9f83fa75dd633f"
+      }
+    },
+    "tokenizer_sha256": "44610e06597b965fcfc7d3ff647980ec4aa70b81804cef8da76c879dfb8b90b9"
+  },
+  "validation_original": {
+    "eval_tokens": 16384,
+    "loss": 2.942885994911194,
+    "perplexity": 18.970516199015325,
+    "top1_accuracy": 0.44085693359375
+  },
+  "validation_filtered": {
+    "eval_tokens": 16384,
+    "loss": 2.938251242041588,
+    "perplexity": 18.8827959824128,
+    "top1_accuracy": 0.44256591796875
+  },
+  "samples": [
+    {
+      "category": "knowledge",
+      "prompt": "The history of India",
+      "seed": 123,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " ( India ) . His interest in the Indian state of India led to a revolution in India , which resulted in the emerging Kalimpala government 's relocation of the state of India to the state and in the state government of Lan Pradesh . Kal",
+      "seconds": 0.21449054198455997
+    },
+    {
+      "category": "knowledge",
+      "prompt": "The history of India",
+      "seed": 124,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " , and the Jain teaching of the Arab @-@ Persian genealote . The Arabian Genocides , the first to make use of these texts as well as the Cherimon of Ehydig , was the first to",
+      "seconds": 0.2126697920029983
+    },
+    {
+      "category": "knowledge",
+      "prompt": "The history of India",
+      "seed": 125,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " , the Indianapolis \u2013 Nassau region of the Indian Ocean in August 1977 . Raids were delayed by the end of the 1977 \u2013 78 season . \n The Indianapolis \u2013 Nassau region included a section of the Indianapolis",
+      "seconds": 0.21363579199532978
+    },
+    {
+      "category": "knowledge",
+      "prompt": "The Moon is",
+      "seed": 123,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " a spheres of moisture . \n Nordenska , like most other Moon Curaiva , has a low @-@ level balance at its surface and lower part of its cloud stellar , and has fewer liquid cooling",
+      "seconds": 0.21370804199250415
+    },
+    {
+      "category": "knowledge",
+      "prompt": "The Moon is",
+      "seed": 124,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " a \" B @-@ C @-@ C @-@ C @-@ C @-@ B @-@ C @-@ C @-@ C \" . The C @-@ C @-@ C @-@ C / C is a \" C @-@ C \" . Apart from \" The C @-@ C @-@ C / C @-@ C . \" , the C @-@",
+      "seconds": 0.21289087500190362
+    },
+    {
+      "category": "knowledge",
+      "prompt": "The Moon is",
+      "seed": 125,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " one of the world 's longest @-@ running and longest @-@ running in the United States , and is still the world 's longest @-@ lived musician . It is also the longest @-@ serving American musical by an American musician , he also performed at several notable British music",
+      "seconds": 0.21352683298755437
+    },
+    {
+      "category": "history",
+      "prompt": "In the early twentieth century",
+      "seed": 123,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " . The number of locks was restored in the 1920s and 1920s . \n\n = = = Ventilation = = = \n\n In the late 1930s , a number of locks in the main lock were made of brick . The lock",
+      "seconds": 0.21992987502017058
+    },
+    {
+      "category": "history",
+      "prompt": "In the early twentieth century",
+      "seed": 124,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " . \n\n = = History = = \n\n The land is now known as the Semigranes Basin . The Semigranes were originally the earliest parts of the Semigranes . In the early 20th century the Semigranes were found",
+      "seconds": 0.21881362498970702
+    },
+    {
+      "category": "history",
+      "prompt": "In the early twentieth century",
+      "seed": 125,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " . This period of inequality is marked by hypotheses of antiquity and civil diseases that are the subject of a massive and aggressive disease that affects the world 's economy , environment , and environment . After being",
+      "seconds": 0.21870958301587962
+    },
+    {
+      "category": "science",
+      "prompt": "Scientists discovered that",
+      "seed": 123,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " the alpha decay of the alpha decay was not known . The alpha decay was found at the time of the formation of the alpha decay . This was applied to two species of alpha @-@ decay : alpha dec",
+      "seconds": 0.21474170798319392
+    },
+    {
+      "category": "science",
+      "prompt": "Scientists discovered that",
+      "seed": 124,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " the fruit bodies are not found in the same habitats , though resident researchers found that the fruit bodies were found in different spiders . \n\n = = Description = = \n\n Coprinema nigra has",
+      "seconds": 0.214977124996949
+    },
+    {
+      "category": "science",
+      "prompt": "Scientists discovered that",
+      "seed": 125,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " the planet was not at roughly 500 @,@ 000 light @-@ years away with an average density of 2 @,@ 800 light @-@ years . The planet was known to have been located near the orbit of an orbit of 5 @.@ 56 light @-@ years (",
+      "seconds": 0.21452045801561326
+    },
+    {
+      "category": "narrative",
+      "prompt": "Once upon a time, a small bird",
+      "seed": 123,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " would lose his eye to a small animal , and then to a larger orchard , the size of a tooth is less than 2 m ( 6 ft ) , but it is often more easy to see which birds are more likely to get a flying feathers .",
+      "seconds": 0.2211474170035217
+    },
+    {
+      "category": "narrative",
+      "prompt": "Once upon a time, a small bird",
+      "seed": 124,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " 's body would be placed under the pleurod 's body , and may be the first to be found in a nest or on other nest sites , in the same habitat . \n\n = = = Predation = = = \n\n The pred",
+      "seconds": 0.22004412501701154
+    },
+    {
+      "category": "narrative",
+      "prompt": "Once upon a time, a small bird",
+      "seed": 125,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " was found . It is thought that the parents were the giant moon Pita , but it has been suggested that the dinosaur Pita was the first to have a feral pigment , though it is uncertain what today is that bone",
+      "seconds": 0.22005883298697881
+    },
+    {
+      "category": "narrative",
+      "prompt": "She opened the door and saw",
+      "seed": 123,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " the building as a \" vulnerable and perhaps an ominous , sunny , and floating roof @-@ framed cube . \" The building is built of concrete gilded , bright tunneling and cooling",
+      "seconds": 0.21786337500088848
+    },
+    {
+      "category": "narrative",
+      "prompt": "She opened the door and saw",
+      "seed": 124,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " the door . The wrecks were sweeping away , and the explosion was misidentified by the firing bullets . A tank was used in a tank in the direction of a bridge over the bridge before being swept away",
+      "seconds": 0.2177294580033049
+    },
+    {
+      "category": "narrative",
+      "prompt": "She opened the door and saw",
+      "seed": 125,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " an altar and bullet holes in the door , with several other pillars from the doors and the door in the door . The door of the door is decorated with three gables . At the door , the entran",
+      "seconds": 0.2175508340005763
+    },
+    {
+      "category": "explanation",
+      "prompt": "Water freezes when",
+      "seed": 123,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " they lose their lesion . \n\n = = Production = = \n\n \" Sleeping the Sea \" was written by Michael Cherry , Jamie Dawkins , and Mike Heppel . The episode marks the first appearance of Andy",
+      "seconds": 0.21462537499610335
+    },
+    {
+      "category": "explanation",
+      "prompt": "Water freezes when",
+      "seed": 124,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " he is attacked by a furious bullet , in which he is shot by a stabbing tablet . The police find a blood teller that the tablet is a tablet , and the other intentions to discharge the t",
+      "seconds": 0.21569787498447113
+    },
+    {
+      "category": "explanation",
+      "prompt": "Water freezes when",
+      "seed": 125,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " it is taught at a university . Though the program is not highly dredged , the happy pictures are widely recognized . \n\n = = = Culture = = = \n\n\n = = = = Odora and gorbas",
+      "seconds": 0.21415216600871645
+    },
+    {
+      "category": "explanation",
+      "prompt": "A computer is a machine that",
+      "seed": 123,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " is used in graphics , such as databases and in the computer , to control and control the process between the computer and the computer . The computer 's computer is a computer for electrolysis and adds electrolysis system",
+      "seconds": 0.2168780830106698
+    },
+    {
+      "category": "explanation",
+      "prompt": "A computer is a machine that",
+      "seed": 124,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " is a telescope for the Mk 2 project and the computer has a CMkA @-@ 8 . The Mk 2 and the other computer is the Mk 2 , the Laser Mk 1 , to a similar computer , after a STAL",
+      "seconds": 0.21702316700248048
+    },
+    {
+      "category": "explanation",
+      "prompt": "A computer is a machine that",
+      "seed": 125,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " is similar to that of the first and second CGI computer . A computer is the \" EVA \" design , which was used at the time of its first production in 1986 . At the time of production , several computer @-@ driven computer computer @-@ sty",
+      "seconds": 0.21728304101270624
+    },
+    {
+      "category": "dialogue",
+      "prompt": "\"Where are you going?\" she asked.",
+      "seed": 123,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": "com where you 're gonna be a giant dream . ' \" In an interview with Allmusic 's Nick Levine , Levine said her graphics \" have been gone down for about a decade in all of the world \" . \n The",
+      "seconds": 0.22210008301772177
+    },
+    {
+      "category": "dialogue",
+      "prompt": "\"Where are you going?\" she asked.",
+      "seed": 124,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": "com . She was a lot of a lot of fun , and the way she played it , she wasn 't loving the song and that 's how much she does . \" In an interview with Kanye West of Newsweek it was revealed that she was",
+      "seconds": 0.22103600000264123
+    },
+    {
+      "category": "dialogue",
+      "prompt": "\"Where are you going?\" she asked.",
+      "seed": 125,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": "com. \n The Souls were originally to be published by Columbia Pictures . They are licensed to a network of networks , which were also licensed to produce a television show . An \" A \" series created to be produced by the NGC",
+      "seconds": 0.22185766699840315
+    },
+    {
+      "category": "list",
+      "prompt": "There are three reasons for this:",
+      "seed": 123,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": "ofer 's resolution , notably as a model of the Aurigae . \n\n = = = Vesicula = = = \n\n Vesicula is the only other species to be named after their fossil teeth when the teeth are fragment",
+      "seconds": 0.21876337501453236
+    },
+    {
+      "category": "list",
+      "prompt": "There are three reasons for this:",
+      "seed": 124,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": "ta table being first introduced in the 1970s . It is the first binocular component to be used in the first phase in the series , although there are no binocular components at the same time as the previous phases . The binoc",
+      "seconds": 0.2192457920173183
+    },
+    {
+      "category": "list",
+      "prompt": "There are three reasons for this:",
+      "seed": 125,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": "t @-@ 1 micro @-@ sensitivity are present in the current description . \n The spectrum of the spectrum of the SI is classifiable as a sensitivistic system . The framework prevents visible",
+      "seconds": 0.21825516599346884
+    },
+    {
+      "category": "instruction_like",
+      "prompt": "To make a cup of tea, first",
+      "seed": 123,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " , or two to one . Popularly , the cup has been described as \" freshly sized waist \" after the mosque 's gas tank was removed . The two of its naturally occurring naturally occurring n",
+      "seconds": 0.22161587499431334
+    },
+    {
+      "category": "instruction_like",
+      "prompt": "To make a cup of tea, first",
+      "seed": 124,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " , but it is not possible to sell to the other mines . \n\n = = Impact = = \n\n\n = = = Function = = = \n\n In the United States , fruit bodies are common and sometimes inhaled , though the exact",
+      "seconds": 0.22150320900254883
+    },
+    {
+      "category": "instruction_like",
+      "prompt": "To make a cup of tea, first",
+      "seed": 125,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " , and then then to a cup of tea . At the same time , while hotel shirts had gone , the tea\ufffd in the paper was given away . In late September , as well as making a bust for Tea , the busting process",
+      "seconds": 0.22102458399604075
+    },
+    {
+      "category": "description",
+      "prompt": "On a clear night, the sky",
+      "seed": 123,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " is on a scale that has been discovered by the giant , and its nerves are lipid . When feeding on the scale of the scale , the chronic bacteria are highly sensitive to fecal fecal fecal",
+      "seconds": 0.2196324169926811
+    },
+    {
+      "category": "description",
+      "prompt": "On a clear night, the sky",
+      "seed": 124,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " is now being tapped in with the blood pressure , and is then tapped by a bit of the blood pressure . When the lungs are tapped to its tissue , the infection is the most prevalent of these adenocarc",
+      "seconds": 0.2184042079898063
+    },
+    {
+      "category": "description",
+      "prompt": "On a clear night, the sky",
+      "seed": 125,
+      "temperature": 0.8,
+      "top_k": 40,
+      "tokens": 60,
+      "completion": " , and to please the wrong man . \n The pigments float as it are more vaguely wrong . A vaguely pulsed vaguely from the sun , and their hieroglyphic motion",
+      "seconds": 0.21889362498768605
+    }
+  ],
+  "test_filtered": {
+    "eval_tokens": 16384,
+    "loss": 2.8933181017637253,
+    "perplexity": 18.05311239488344,
+    "top1_accuracy": 0.4437255859375
+  }
+}
