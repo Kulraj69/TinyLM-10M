@@ -1,0 +1,172 @@
+{
+  "status": "snapshot",
+  "inference": "NumPy CPU FP32 with approximate GELU; not MLX BF16",
+  "tokenizer_sha256": "44610e06597b965fcfc7d3ff647980ec4aa70b81804cef8da76c879dfb8b90b9",
+  "temperature": 0.8,
+  "top_k": 40,
+  "max_new_tokens": 48,
+  "notes": "Test perplexity comparable within a test domain, not across domains. Repetition is a proxy, not quality. EOS may stop stories sooner. No factuality, grammar or alignment score.",
+  "results": [
+    {
+      "model": "WikiText",
+      "step": 540000,
+      "tokens_seen": 552960000,
+      "parameters": 30549504,
+      "checkpoint_sha256": "0662724eb208e4659a9feb707795da1492f1918cb56a77e4ec6739e11f92b186",
+      "tests": {
+        "WikiText": {
+          "loss": 2.9291543940598785,
+          "perplexity": 18.71180099478418,
+          "top1_accuracy": 0.4443359375,
+          "eval_tokens": 8192
+        }
+      },
+      "samples": [
+        {
+          "domain": "story",
+          "prompt": "Once upon a time, there was a little girl named Lily.",
+          "seed": 123,
+          "completion": "n Wester ( born April 9 , 1986 ) . Rachel 's father , Nelson , died . He was buried in the Vancouver Cemetery . \n\n = = = Ups",
+          "generated_tokens": 48,
+          "ended_eos": false,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "domain": "story",
+          "prompt": "Once upon a time, there was a little girl named Lily.",
+          "seed": 456,
+          "completion": "R. \n\n = = = Post @-@ mortem = = = \n\n After hearing about his dream , a crowd of around 700 , Hay of the Son of the Garden of the",
+          "generated_tokens": 48,
+          "ended_eos": false,
+          "repeated_trigram_fraction": 0.021739130434782594
+        },
+        {
+          "domain": "story",
+          "prompt": "One day, a tiny dragon found a blue box.",
+          "seed": 123,
+          "completion": "Cu , an acoustic guitar , a green and white box.Cu . This has been used in overdubbed boxes as a stereo guitar . On the cover of The Eterne",
+          "generated_tokens": 48,
+          "ended_eos": false,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "domain": "story",
+          "prompt": "One day, a tiny dragon found a blue box.",
+          "seed": 456,
+          "completion": "dx for the first half . The blue box was not to be the only one in which the blue box was made , and was later re @-@ issued as a bonfire . The original box was sold to the National",
+          "generated_tokens": 48,
+          "ended_eos": false,
+          "repeated_trigram_fraction": 0.04347826086956519
+        },
+        {
+          "domain": "story",
+          "prompt": "Tom and his dog went to the park.",
+          "seed": 123,
+          "completion": "ToCoCoCoCoCoCoCoCoCoCoCoCoCoCoCoCoCoCoCoCoCoCoCo",
+          "generated_tokens": 48,
+          "ended_eos": false,
+          "repeated_trigram_fraction": 0.9347826086956522
+        },
+        {
+          "domain": "story",
+          "prompt": "Tom and his dog went to the park.",
+          "seed": 456,
+          "completion": "C. Hayes loved the show 's parents . \n In the episode \" The Candus \" , Brian is taken to the DC Comics office that is a message in the DC Com",
+          "generated_tokens": 48,
+          "ended_eos": false,
+          "repeated_trigram_fraction": 0.04347826086956519
+        },
+        {
+          "domain": "story",
+          "prompt": "The rabbit was scared of the dark, but",
+          "seed": 123,
+          "completion": " the airspace , which was only the same , had been converted to the airspace in 1966 , being converted to a cube . In 1967 , the aircraft was deployed to Westf",
+          "generated_tokens": 48,
+          "ended_eos": false,
+          "repeated_trigram_fraction": 0.08695652173913049
+        },
+        {
+          "domain": "story",
+          "prompt": "The rabbit was scared of the dark, but",
+          "seed": 456,
+          "completion": " it was impossible for a single @-@ seat storage , as it was to the north of the ring to the south of the street . The street was named after the site 's executive director , George",
+          "generated_tokens": 48,
+          "ended_eos": false,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "domain": "general",
+          "prompt": "The history of India",
+          "seed": 123,
+          "completion": " , Maurice Chapman 's The Cabinet of the Lower Peninsula . \n Baker 's The Cabinet of the Peninsula was based on his father 's birth @-@",
+          "generated_tokens": 48,
+          "ended_eos": false,
+          "repeated_trigram_fraction": 0.19565217391304346
+        },
+        {
+          "domain": "general",
+          "prompt": "The history of India",
+          "seed": 456,
+          "completion": " . In 1928 , Puri began his secondary education in Hindi , Telugu , following the establishment of the Maharaja School of Technology . The first school , a high school ,",
+          "generated_tokens": 48,
+          "ended_eos": false,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "domain": "general",
+          "prompt": "The Moon is",
+          "seed": 123,
+          "completion": " a large platform of the Pythagorean Desert , which contains a series of hills , gables , and a few stretches of tidal foothills , and has been fenced",
+          "generated_tokens": 48,
+          "ended_eos": false,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "domain": "general",
+          "prompt": "The Moon is",
+          "seed": 456,
+          "completion": " the third video game in the Moon and the sixth installment in the series . In the game , Wizards of Oslo , the player controls the robot and gives a vision of the",
+          "generated_tokens": 48,
+          "ended_eos": false,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "domain": "general",
+          "prompt": "In the early twentieth century",
+          "seed": 123,
+          "completion": " , he took on a more powerful role in the work of Giuseppe Pinimier . He continued for several years , and was a supporter of the Greeks at the University of Iceland",
+          "generated_tokens": 48,
+          "ended_eos": false,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "domain": "general",
+          "prompt": "In the early twentieth century",
+          "seed": 456,
+          "completion": " . In 2001 , the fictionalised version of the film was re @-@ released as a short film . The project was canceled due to the length of the film . Like the film , the film received mixed reviews .",
+          "generated_tokens": 48,
+          "ended_eos": false,
+          "repeated_trigram_fraction": 0.021739130434782594
+        },
+        {
+          "domain": "general",
+          "prompt": "Scientists discovered that",
+          "seed": 123,
+          "completion": " the planet is only a few kilometers in size , as it is about 150 million years old . \n In November 2012 , the Moon was named after the moon , the \" Universe \" , as is known",
+          "generated_tokens": 48,
+          "ended_eos": false,
+          "repeated_trigram_fraction": 0.0
+        },
+        {
+          "domain": "general",
+          "prompt": "Scientists discovered that",
+          "seed": 456,
+          "completion": " the Ahmad Khammiqsiq Ahmad Khammiq Azmad Ahmad Khammiqsiq Ahmad Khammiq S",
+          "generated_tokens": 48,
+          "ended_eos": false,
+          "repeated_trigram_fraction": 0.5869565217391304
+        }
+      ]
+    }
+  ]
+}
