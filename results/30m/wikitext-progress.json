@@ -1,0 +1,47 @@
+{
+  "status": "in_progress",
+  "observed_at": "2027-01-02T09:57:44.534352+00:00",
+  "token_budget": 600000512,
+  "latest_train_row": {
+    "step": "547800",
+    "tokens_seen": "560947200",
+    "train_loss": "2.9720599365234377",
+    "validation_loss": "",
+    "validation_perplexity": "",
+    "validation_top1_accuracy": "",
+    "train_tokens_per_second": "7356.074169716294",
+    "mean_step_seconds": "0.13920468668133254",
+    "peak_memory_gib": "1.1363446079194546",
+    "training_seconds": "74223.99453557176",
+    "learning_rate": "6.564430805156007e-05"
+  },
+  "latest_validation_row": {
+    "step": "547000",
+    "tokens_seen": "560128000",
+    "train_loss": "2.9557029700279234",
+    "validation_loss": "2.9569131731987",
+    "validation_perplexity": "19.238494104907833",
+    "validation_top1_accuracy": "0.43768310546875",
+    "train_tokens_per_second": "7408.490922204217",
+    "mean_step_seconds": "0.1382197819708381",
+    "peak_memory_gib": "1.1363446079194546",
+    "training_seconds": "74112.98535472694",
+    "learning_rate": "6.588271207874641e-05"
+  },
+  "initial_validation_row": {
+    "step": "0",
+    "tokens_seen": "0",
+    "train_loss": "",
+    "validation_loss": "8.411982476711273",
+    "validation_perplexity": "4500.6741547811325",
+    "validation_top1_accuracy": "6.103515625e-05",
+    "train_tokens_per_second": "",
+    "mean_step_seconds": "",
+    "peak_memory_gib": "",
+    "training_seconds": "",
+    "learning_rate": ""
+  },
+  "recent_median_tokens_per_second": 7352.99838687804,
+  "estimated_remaining_training_hours": 1.4753358632012652,
+  "note": "Live CSV snapshot; not a completed run or ETA guarantee."
+}
