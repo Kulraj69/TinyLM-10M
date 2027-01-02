@@ -1,0 +1,51 @@
+{
+  "vocab_size": 4096,
+  "hidden": 512,
+  "layers": 9,
+  "heads": 8,
+  "max_context": 256,
+  "context": 256,
+  "batch": 4,
+  "parameters": 30549504,
+  "precision": "bf16",
+  "parameter_dtype": "float32",
+  "optimizer": "AdamW",
+  "learning_rate": 0.0006,
+  "max_steps": 585938,
+  "dataset": {
+    "source": "WikiText-103 raw v1, full official train split; original validation/test and pilot tokenizer preserved",
+    "dataset_url": "https://huggingface.co/datasets/Salesforce/wikitext/resolve/main/wikitext-103-raw-v1/",
+    "dataset_card": "https://huggingface.co/datasets/Salesforce/wikitext",
+    "vocab_size": 4096,
+    "fixture": false,
+    "splits": {
+      "train": {
+        "text_bytes": 539931870,
+        "tokens": 153819191,
+        "sha256": "d4f43c552ffd6ff64f71d37c8c7f0a5a2c38a1f9bc36d9471811479a2550ec6e",
+        "bin_sha256": "68d98690ac41d083b0fa3431433107fc92eab9149fe98a1f7ecdce90494f1617"
+      },
+      "valid": {
+        "text_bytes": 1145547,
+        "tokens": 322028,
+        "sha256": "fbf387067edf87fc0f11e8cc1708be8ff6c944f6eeb98c1e34140c8a95629a00",
+        "bin_sha256": "ebe6a0209e80c46abdd55e6f68b0f13cccfe25f5d4a7115d999c04a8ba1870c4"
+      },
+      "test": {
+        "text_bytes": 1289123,
+        "tokens": 367614,
+        "sha256": "7952b062817620ac99b47296dc945942b55068d0e85baf1f95f300c7ad1480ef",
+        "bin_sha256": "42f296ca833c81d5838ba8050c7b81957db410d15e72b9801a4a238b35770ae7"
+      }
+    },
+    "tokenizer_sha256": "44610e06597b965fcfc7d3ff647980ec4aa70b81804cef8da76c879dfb8b90b9",
+    "extends_train_bin_sha256": "997bcee3f040544c6b93320267ba2cc5e8a4fbbf984fca60421d5a30a5215cae",
+    "pilot_prefix_tokens": 19090120,
+    "train_shards": {
+      "train-00000-of-00002.parquet": "74da360f23826045b3e6ac6375411fdb15f003030aa74f2596ed08b857cb9212",
+      "train-00001-of-00002.parquet": "ba090ac30dbf5461e8dcbdd1a1b8e6f3cf9c2c756d64f0c1220450acd514f720"
+    }
+  },
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "device": "Device(gpu, 0)"
+}
