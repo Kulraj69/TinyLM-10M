@@ -81,7 +81,11 @@ Run in the original Mac workspace with the pilot artifacts and data available:
 
 ## Next experiment: 30M
 
-The [improvement protocol](docs/IMPROVEMENT.md) includes a bigram baseline, overlap-filtered evaluation, a 36-sample prompt suite, and three short learning-rate trials before a 600M-token run. From the original Mac project directory run `bash improve.sh`. The GPU execution is pending. [Study guide](docs/STUDY.md).
+The [improvement protocol](docs/IMPROVEMENT.md) includes a bigram baseline, overlap-filtered evaluation, a 36-sample prompt suite, and three short learning-rate trials before a 600M-token run. From the original Mac project directory run `bash improve.sh`. **WikiText 30M is training on Apple M4.** The [live-run snapshot](results/30m/wikitext-progress.json) records 560.95M of 600.00M sampled positions on 2027-01-02, and the [saved-checkpoint comparison baseline](results/30m/wikitext-corpus-snapshot.json) records 16 actual completions at 552.96M positions. [Study guide](docs/STUDY.md).
+
+## TinyStories vs WikiText (30M)
+
+[Matched-corpus experiment](docs/STORIES30.md): independent 30.55M-parameter models with identical token budget, optimizer and tokenizer. The TinyStories launcher is prepared and native execution is pending. Final results are not yet available. The [124M GPU reproduction plan](docs/STORIES30.md#124m-gpt-2-preparation) includes benchmark and budget estimation.
 
 ## Safety research
 
